@@ -1,0 +1,465 @@
+<!--
+    Page style inspired from https://glaudo.github.io
+-->
+
+<head>
+    <title>G.M. Tomaselli</title>
+    <link rel="icon" type="image/png" href="images/favicon-32x32.png">
+    <link rel="stylesheet" href="style.css">
+    <base target="_blank">
+</head>
+
+<body>
+
+<header id='header'>
+    <div id="header-2">
+
+    <div id="menu-button" onclick="flipSideMenuState()">
+        <div id="menu-button-bar1" class="menu-button-bar"></div>
+        <div id="menu-button-bar2" class="menu-button-bar"></div>
+        <div id="menu-button-bar3" class="menu-button-bar"></div>
+    </div>
+
+        <h1 id='header-title'><a href='index.html' target="_self">Giovanni Maria Tomaselli</a></h1>
+        
+        <nav id='navbar'>
+            <a href='index.html' id='aboutme' target="_self">About me</a>
+            <a href='research.html' id='research' target="_self">Research</a>
+            <a href='teaching.html' id='teaching' target="_self">Teaching</a>
+            <a href='olympiads.html' id='olympiads' target="_self">Olympiads</a>
+            <a href='other.html' id='other' target="_self">Other</a>
+        </nav>
+    </div>
+</header>
+
+<div id='side-menu'>
+<nav id='navbar-mobile'>
+<a href='index.html' id='aboutme-mobile'>About me</a>
+<a href='research.html' id='research-mobile'>Research</a>
+<a href='teaching.html' id='teaching-mobile'>Teaching</a>
+<a href='olympiads.html' id='olympiads-mobile'>Olympiads</a>
+<a href='other.html' id='other-mobile'>Other</a>
+</nav>
+</div>
+
+<script lang='javascript'>
+    function flipSideMenuState() {
+        var menubutton = document.getElementById('menu-button');
+        var sidemenu = document.getElementById('side-menu');
+        if (menubutton.classList.contains('change')) {
+            menubutton.classList.remove('change');
+            sidemenu.classList.remove('change');
+        }
+        else {
+            menubutton.classList.add('change');
+            sidemenu.classList.add('change');
+        }
+    }
+</script>
+
+<br>
+
+<!--
+    The code up to here is the same in all pages. It should be copy-pasted. Github.io does not support php or any server operation.
+-->
+
+<script lang='javascript'>
+    document.getElementById('other').classList.add('selected-page');
+    document.getElementById('other-mobile').classList.add('selected-page');
+</script>
+
+<div id='content'>
+    <h1>Starship Flight 16 (December 2026)</h1>
+    
+    <figure class="float-right">
+      <img src="flight-16-images/dream-bigger.jpeg" decoding="async">
+      <figcaption>Photo composite showing launch, booster catch and Ship catch of Starship Flight 16.<br>&#169; Andrew McCarthy (@AJamesMcCarthy) &mdash; <i>"Dream Bigger"</i>.</figcaption>
+    </figure>
+    
+    <p>In December 2026 I witnessed in person the first complete recovery of an orbital rocket, following the sixteenth launch of Starship in Starbase, Texas. I believe this moment will be looked back on in the future as the technological breakthrough that opened the doors to cheap and abundant access to space, including human space travel. Given the significance of this experience, I decided to write this short memoir about it.</p>
+    
+    <p>This page was last updated on December 28, 2026.</p>
+    
+    <p>Here are the links to all the sections within this page:</p>
+    
+    <ul>
+    <li><a href="#what-is-so-special" target="_self">What is so special about space?</a></li>
+    <li><a href="#rockets" target="_self">Rockets</a></li>
+    <li><a href="#photos" target="_self">A note on photos</a></li>
+    <li><a href="#T-3d" target="_self">T&minus;3d: rollout</a></li>
+    <li><a href="#T-2d" target="_self">T&minus;2d: full stack</a></li>
+    <li><a href="#T-1d" target="_self">T&minus;1d: stage 0 abort</a></li>
+    <li><a href="#T-0d" target="_self">T&minus;0d: launch and booster catch</a></li>
+    <li><a href="#T+1d" target="_self">T&plus;1d: the Holy Grail of Rocketry</a></li>
+    <li><a href="#T+2d" target="_self">T&plus;2d: empty pads</a></li>
+    </ul>
+    
+    <h2 id="what-is-so-special">What is so special about space?</h2>
+    
+    <p>Nothing, really. Space is just most of what there is. Once I realized it, as a kid, curiosity about how the world around me works naturally translated into a passion for outer space. Maybe it's simply a non-anthropocentric mindset, but it would sound almost contradictory, to me, to spend one's time trying to figure out the secrets of our tiny blue marble without spending at least as much time investigating everything outside it. I, a microscopic insect, want to cling to the top of the hair of the rabbit pulled out of the magician's hat, and watch the show outside, rather than sink to the bottom of the fur. We came out of the sea 400 million years ago, climbed down from the trees 6 million years ago, founded the first cities 5000 years ago, invented the telescope and observed the other planets 400 years ago, took the first flight 120 years ago, discovered there are other galaxies 100 years ago, and set foot on the moon 60 years ago. We are part of a long effort of the Universe to understand itself, and that's what space exploration is all about. In fact, space travel is just <i>barely</i> possible for us. The limitations of our biology and the gravity of our home make sending spacecraft and our bodies out there extraordinarily difficult, inspirational, and epic. Space exploration is the thing that provokes in me the most visceral feelings I have ever experienced.</p>
+    
+    <h2 id="rockets">Rockets</h2>
+    
+    <p>My first contact with rockets came from the initial pages of the astronomy atlas I had since the early 2000s, which featured drawings of a Saturn V with its typical Apollo mission profile, and also of the Space Shuttle. With the advent of the internet, as a teenager, I began following news on scientific interplanetary missions, but it wasn't until about 2014 that I developed an interest in the rocket industry as well. Probably I had good reasons, because the panorama was pretty stale before then. I mean, before a private aerospace company known as SpaceX started seriously trying to propulsively land their first stages. I simply loved it. It was the right ambitious and consequential idea, and they had an approach ("test like you fly") opposite to the rest of the industry: if something had perhaps a 60% chance of working, they would go for it, accepting dozens of spectacular public failures during the process. NASA could never. In fact, SpaceX was ridiculed by many for attempting what was seen as an impossible feat, or a "dream". But of course they managed, on 21 December 2015 (22 December UTC). I rewatched the <a href="https://www.youtube.com/live/O5bTbVbe4e4?si=Cg7kVrLSNT3GC1Z7&t=1858">Orbcomm OG2-2 launch webcast</a> tens, maybe hundreds of times (and I still do every now and then), and every single time it made me cry. Because I knew that reusable rockets are on the critical path for making life multiplanetary. For the following years, I watched every single Falcon 9 launch live, at any time of the day, until the reusable rocket program became so revolutionarily successful that Falcon 9 launches and landings became, dare I say, boring.</p>
+    
+    <p>People that know me may be surprised to hear that, in general, watching rockets often makes me lose control. The thing is, rocket launches (and landings) are <i>too graphic</i>. They are quite literally a visual depiction of humanity clawing its way out of this planet, and sometimes I just cannot sustain that view. There's a very specific gut-clenching feeling I get during liftoff and ascent, as if my body also felt the immense pressure inside the rocket engines. Landings are different: when I see Falcon 9's suicide burn (or hoverslam, if you prefer softer terms), breathing becomes hard, and the back of my mind can't help but think &laquo;No! No! No way! No... Yes!!!&raquo; Launches where the stakes are high, because of the payload or the relevance for rocket development, are something I tolerate even worse.</p>
+    
+    <p>SpaceX was founded by Elon Musk with the ultimate goal of colonizing Mars and making life multiplanetary. Beginning in 2005, Elon had floated the idea of a Big F. Rocket (BFR) for that purpose. Over the years the early designs evolved, assuming the names of Mars Colonial Transporter (MCT), Interplanetary Transport System (ITS), and again Big F(alcon?) Rocket (BFR). I remember following with excitement the first concrete progress in the late 2010s, with the switch from carbon fiber composite to stainless steel, the renaming to Starship, the construction of Starhopper the flying water tower, and the SN-series with the high-altitude belly flop tests. Then I watched with utter disbelief the biggest and most powerful rocket in history take off, inaugurating the integrated flights of Starship, and the Super Heavy booster being caught by the launch tower (aka Mechazilla) on Flight 5. History was unfolding on a public road, close to a previously undeveloped coastal village in Boca Chica, Texas. Such an unusual environment, yet such a perfect place for a spaceport.</p>
+        
+    <p>After a decade of watching launches online, I moved for work to the United States in September 2024, promising myself that I would go and witness one in person. My heart was still with Falcon 9, and I was initially thinking that catching one of its hundreds of Starlink missions, or preferably one that involved a return to launch site (RTLS), would be easy enough. I also considered a couple of Falcon Heavy launches. But as the Starship program developed and achieved higher cadence, I told myself I might as well skip the baby steps and jump straight to the front row of history. After Mechazilla caught Ship 42 on Flight 15, with Booster 22 narrowly missing a successful RTLS, it was clear that the time was ripe for SpaceX to achieve the first complete recovery of an orbital rocket system, aka the Holy Grail of Rocketry. With Flight 16 on the horizon during the 2026 Christmas break, I would have damned myself for watching this one online too. After B23's static fire on December 11, I studied the NOTAMs, the NOTMARs, and the historical delays between testing and launch dates, and booked my trip for December 18-24. It was such a good call, because SpaceX later announced launch windows for December 20, 21, and 22.</p>
+    
+    <h2 id="photos">A note on photos</h2>
+    
+    <p>I came to Starbase to watch the launch and catches with my eyes, not through the screen of my phone. But honestly, I wouldn't have the capacity to properly operate a phone camera anyway, when my body is shaking as hard as it does during a rocket launch. So I have no pictures or videos of the most exciting moments of the trip. Luckily, many professional photographers captured those. I will thus incorporate some of their pictures here, properly crediting the photographers, choosing ones taken from a point of view similar to mine during the events. All pictures without explicit credits are my own.</p>
+    
+    <h2 id="T-3d">T&minus;3d (December 18): rollout</h2>
+    
+    <p>I landed in Brownsville in the evening, greeted in the airport's lobby by a gigantic print of a photograph of one of the SN prototypes. I got my rental Honda Civic, decided that my driving soundtrack for the entire duration of the trip would be given by <a href="https://open.spotify.com/playlist/0A9MEKXrgSi8eynrPLARlB?si=778d8fa310444668">Test Shot Starfish</a> plus a bit of <a href="https://open.spotify.com/playlist/3dkHk2JCs4PDO3fXW6nfLL?si=b365358fa78d4bbe">Everyday Astronaut</a>, reached my hotel in South Padre Island half an hour later, and spent the next 90 minutes studying the possible locations to watch the launch from. The cheapest and lowest-effort option was the public Isla Blanca beach, at the southern tip of South Padre, about 8 km from the launch pad. The main alternative was paying 200 dollars to watch from one of the properties on Tarpon Bend Drive, about 6.2 km away and with a better perspective on Pad 2, the one used for the upcoming launch. Meanwhile, I was keeping an eye on the <a href="https://www.youtube.com/@NASASpaceflight">NASASpaceflight</a> (NSF) stream, which reported a road delay from midnight to 4:00, presumed to correspond to the rollout of Ship 43. That meant it was not the time to sleep.</p>
+        
+    <p>I left immediately, drove half an hour west toward the port of Brownsville, and another half hour east on Highway 4 (aka Boca Chica Boulevard). Passing for the first time by Starbase was exhilarating. Can you imagine driving by actual rockets, sitting there on the side of the road? And the Megabays, and the Gigabay, and the Starfactory with the nosecones of all future Ships, and the big clock counting down to the next launch. Oh my God! Having left the production site behind me, I continued for 3 km and parked the car on the side of Highway 4. Right across the road, Super Heavy Booster 23 was standing on the launch pad, under low clouds, illuminated by the lights of the launch tower. Everything else was dark, the wind was blowing hard, and I was completely alone. The atmosphere was so eerie, it seemed like a scene from another planet. My mind could only think: &laquo;What crazy kind of place is this??&raquo;</p>
+    
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t-3d/ghosty-pad.jpeg" loading="lazy" decoding="async">
+          <figcaption>Super Heavy Booster 23 on Pad 2, waiting for its partner, Ship 43.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t-3d/ship-rolling.jpeg" loading="lazy" decoding="async">
+        <figcaption>Ship 43 rolling on Highway 4, from the production site to the pad.</figcaption>
+      </figure>
+      <figure>
+        <img src="flight-16-images/t-3d/ship-42.jpeg" loading="lazy" decoding="async">
+        <figcaption>Heat shield of Ship 42 (the first ever to be caught) in the Gigabay, with new tiles replacing the ones that fell off during the ascent of Flight 15.</figcaption>
+      </figure>
+    </div>
+    
+    <p>But I had a Ship rollout to catch, so I started walking west toward the production site. That's when I began to realize that my mind was tricking me, and my sense of scale was broken. It seemed like I was making no progress at all, with the buildings always remaining at the same distance away. The Gigabay in front of me and the launch pad behind seemed so close together, and yet it was taking me weirdly long to walk from one to the other. After half an hour, as I was finally approaching the production site, a police car stopped me and asked me to stay in the parking area on the side of the road, as they were about to &laquo;transport something&raquo;.</p>
+    
+    <p>It was a rather long wait. But finally, around 1:00, the Ship Transport Stand, with Ship 43 on top of it, appeared from behind the Gigabay and slowly moved toward me, escorted by police cars. I felt waves of excitement as the Ship was getting closer and closer, and when it passed within 20 meters of me I had a eureka moment. Having it so close finally allowed my brain to get the sense of scale back together. That thing was huge. Plainly, simply, just huge. For a few seconds I had the clear mental image of the enormous, fully fueled Ship being shot into space on top of the even bigger booster, at several times the speed of sound. But as the Ship rolled past me (with its rugged leeward side giving way to the shiny and smooth heat shield), my sense of scale broke again, and that image returned to being just a bunch of impressive words.</p>
+    
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t-3d/ghosty-gigabay.jpeg" loading="lazy" decoding="async">
+          <figcaption>The Gigabay casts shadows on the clouds.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t-3d/nosecones.jpeg" loading="lazy" decoding="async">
+        <figcaption>Nosecones of the future Ships inside Starfactory.</figcaption>
+      </figure>
+      <figure>
+        <img src="flight-16-images/t-3d/ship-meets-booster.jpeg" loading="lazy" decoding="async">
+        <figcaption>Ship 43 meets Booster 23 at Pad 2.</figcaption>
+      </figure>
+    </div>
+    
+    <p>I momentarily let the Ship pass and walked in the opposite direction, as I wanted to take a closer look at the production site. I peeked into the Gigabay, looking at the heat shields of the two previously recovered ships, namely Ship 40 (from the sea) and Ship 42 (the first to be caught by the tower), took a look at the Megabays and the murals depicting Starships on Mars, and then started walking back east, now in the rain, trying to catch up with Ship 43. It took a while, but eventually I reached it and walked with the Ship the last stretch, before it turned right into the launch complex. I saw the Ship coming up close to its partner, Booster 23, ready to be stacked. Something in the launch complex was now loudly venting. Given that it was late into the night, and knowing that several more hours could pass before stacking, I called it a day and drove back to the hotel in South Padre, arriving at 3:00. I was still so excited that I could not fall asleep until 4:00, despite one hour of jet lag.</p>
+        
+    <h2 id="T-2d">T&minus;2d (December 19): full stack</h2>
+    
+    <p>When I woke up, the grackles in South Padre were singing, and Starship was fully stacked on Pad 2. After breakfast, I went scouting potential launch viewing locations. I parked at the South Padre Visitors Center and walked 20 minutes to Dolphin Cove, near Isla Blanca Beach. The view of the launch complex from there was really neat, and it seemed much closer than 8 km away. The launch towers and the Gigabay towered over the otherwise flat horizon. The only issue was related to the orientation of Pad 2: as pointed out by other rocket nerds online (in particular <a href="https://www.youtube.com/CSIStarbase">CSI Starbase</a>), the launch tower almost completely hides the vehicle. This may not be much of an issue during the launch, but it would perspectively flatten the final maneuvers before the catches, and potentially hide the touchdown on the chopsticks. I also quickly swung by the Old Causeway on Long Island, but the place seemed a bit sketchy and it didn't seem to have any actual advantage compared to Isla Blanca.</p>
+    
+    <p>So I drove all the way west, got food for the day, and headed east on Highway 4, this time in daylight. Just before reaching Starbase, I turned into Tarpon Bend Drive. Here, three properties sell 200-dollar tickets to watch launches and catches 6.2 km away from the pad, the closest the public can get without getting an invite from SpaceX or venturing into Mexico. I immediately confirmed with my own eyes that the area also had a much nicer view of Pad 2 than Isla Blanca. The three properties are: Raptor Roost, Rocket Ranch Outpost, and Starship Station. For some reason, I wasn't familiar with Raptor Roost at the time. Rocket Ranch looked very popular among rocket nerds, but it gets very crowded and it would require me to get shuttled back and forth, and I am not a fan of losing autonomy. As for Starship Station, the owner Maria Pointer was there when I visited. Her place was an empty lot adjacent to the Rio Grande, with grackles, pelicans, and seagulls flying around, and a good view over Massey's test site across a stretch of Mexican land. I had a chat with Maria and bought a ticket for December 20-22.</p>
+        
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t-2d/elonrwa.jpeg" loading="lazy" decoding="async">
+          <figcaption>ElonRWA meme portrait.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t-2d/full-stack.jpeg" loading="lazy" decoding="async">
+        <figcaption>Starship fully stacked on Pad 2. Note the truck in the bottom-right for scale.</figcaption>
+      </figure>
+      <figure>
+        <img src="flight-16-images/t-2d/full-stack-detail.jpeg" loading="lazy" decoding="async">
+        <figcaption>Detail of Ship 43 stacked on top of Booster 23, sustained by the chopsticks and connected to the Ship QD arm.</figcaption>
+      </figure>
+    </div>
+    
+    <p>Having finally chosen my launch viewing location, I drove back to the place I had left 11 hours before: the launch pad, this time having a fully stacked shiny Starship sitting on top of it. I stepped out of my car and, just like that, I was less than 200 m away from the biggest rocket in history. I will repeat it many times in this diary, but the launch complex at Starbase is an unreal place. In daylight, there were simply too many things to look at. The launch tower contained an intricate net of enormous pipes, going up to and through the Ship Quick Disconnect (QD) arm, attached to its interface on the skirt of Ship 43. The chopsticks were still under the Ship's armpit, left there from the overnight stacking. Super Heavy was proudly displaying its three asymmetric black grid fins, and the decals "B23" near the bottom of the liquid oxygen (LOX) tank. The booster looked smoother and shinier than the rugged leeward side of the Ship. I could only grasp the scale of it all by comparison, when the occasional truck delivered water to be used by the deluge system, or SpaceX workers walked on the Ship QD arm or the deck of the mount.</p>
+    
+    <p>I walked a few hundred meters down Highway 4. From its entrance to the Pad 2 tower, the launch complex seemed flat and empty. I guess it's not a good idea to have valuable hardware too close to 33 Raptor engines at liftoff. But on the north side of the complex, the ridiculously large propellant tank farm dominated the scene with all sorts of pipes, active vents, and trucks delivering liquid methane (CH4) and oxygen every few minutes. And then, on the other side of the road, there was Starhopper, looking over its descendants since the beginning of the whole program. Because I could come within 20 m of it and thus compare it with my own size, I had a second eureka moment, after the one from the previous night. Starhopper is just enormous, its legs are so thick! It's really hard to picture its size from the videos of its flights, because it was featured only next to other big objects. The same principle applies by extension to everything concerning Starship.</p>
+        
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t-2d/mural.jpeg" loading="lazy" decoding="async">
+          <figcaption>Mars mural adjacent to the Gigabay.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t-2d/starhopper.jpeg" loading="lazy" decoding="async">
+        <figcaption>Therapist: &laquo;Flying Water Tower isn't real, it can't hurt you.&raquo; Flying Water Tower:</figcaption>
+      </figure>
+      <figure>
+        <img src="flight-16-images/t-2d/from-beach.jpeg" loading="lazy" decoding="async">
+        <figcaption>Launch towers of Pad 2 (left) and Pad 1 (right) seen from Boca Chica Beach.</figcaption>
+      </figure>
+    </div>
+    
+    <p>Content with daytime sightseeing of the launch complex, I told myself that if Highway 4 is a public road, then I would do things I usually do on public roads. So I got into the car, changed clothes and shoes, and started <a href="https://www.strava.com/activities/21403217476">one of my most epic runs ever</a>. I reached the production site, ran back to the launch pad, passed by the future Air Separation Unit (ASU), turned right on Boca Chica Beach, and ran all the way to the Mexican border. Here a Border Patrol car honked at me when I got too close to the river, so I turned back and finished the 18-km run back at the launch pad. The fully stacked Starship on the launch pad dominated my field of view at any point during the run.</p>
+    
+    <p>I almost did not have the courage to leave that place, but I really needed a shower. Back at the hotel, I looked for updates on the launch date. It looked like December 20 (the day after) was still on, even though the weather was only about 45% favorable. I had been checking the forecast from before my arrival, and I was secretly hoping for a scrub to December 21 to have clear skies and more spectacular views. Elon also tweeted that SpaceX was targeting Monday, but later corrected himself saying that Sunday was still possible if the weather improved. In any case, my anticipation was growing. That afternoon, SpaceX also released <a href="https://youtu.be/ySV9CaDPTak">Don't Panic</a>, the fifth episode of the Starship documentary series, which I of course watched immediately before having dinner and going to sleep.</p>
+        
+    <h2 id="T-1d">T&minus;1d (December 20): stage 0 abort</h2>
+    
+    <p>It was launch day, weather permitting. Visibility was bad enough that Starbase could not be seen from South Padre. After breakfast and a supermarket stop, I drove one hour straight to Tarpon Bend Drive, arriving 15 minutes before the road closure scheduled for 10:30. The 75-minute launch window opened at 15:00. I parked at Starship Station, where several other cars, campervans, and buses were already present. Here I could at least see the towers and the Gigabay, but the air was still very misty. I was really hoping clouds would clear out, or that they would scrub the launch to the day after.</p>
+    
+    <p>Visibility did improve as the hours passed, and by 13:00 (&minus;2h) the lowest clouds had risen well above the launch towers. Around the same time, the methane reclaim vent became visible, bringing the launch complex alive. I was nervously walking up and down Tarpon Bend Drive, listening to the <a href="https://www.youtube.com/live/HP8cnsgYsn8">NSF stream</a> from my phone, and seeing the Rocket Ranch Outpost grow a large crowd as its shuttles arrived. Well-known Starbase observers, such as Max Evans from NSF, had installed their professional cameras on the "Don't Panic" container at the back of the Outpost. At T&minus;55m the SpaceX flight director verified go for prop load. Given the subcooled nature of Starship's propellants, once prop load begins teams have about 10 minutes of wiggle room to make launch happen. Things were starting to get real very quickly. At T&minus;40m SpaceX started streaming on X, which I listened to until T&minus;20m, when Dan Huot announced a methane leak in the ground equipment, and therefore a scrub for the day. Tension relieved, but no disappointment. The day after would bring much better visibility.</p>
+    
+    <p>With the anticipation gone, and waiting for Boca Chica Beach to reopen, I talked a lot with the others at Starship Station. I met the founders of <a href="https://www.spacepoint.org">Spacepoint</a>, a non-profit based in Idaho driving awareness and participation in space exploration. It turned out they were also familiar with LIGO Hanford (which I visited in 2024) and the LISA mission (which I am a community member of). I then had a long discussion with Maria Pointer and her husband Ray Pointer. They used to live where the "X" is today, near the former Boca Chica Village. Maria told me the whole story of how the place went from a remote village to the center of attention of the world's aerospace community. There was a lot of initial enthusiasm among locals when SpaceX arrived, followed by fear due to uncertainty about the future of their local community. About five people never sold their property to SpaceX, and retained their house which is now incorporated into the city of Starbase. People from other countries, close to proposed future spaceports, interviewed her, afraid that a similar amount of disruption could one day hit their towns. She also recalled several conversations with Elon, where she told him she would be documenting online all the events (on <a href="https://www.facebook.com/SpaceXBocaChica">her Facebook page</a> and <a href="https://www.youtube.com/@starshipbocachica">YouTube channel</a>) and asked him to build infrastructure (such as roads and a second escape route) the locals had always wanted. Apparently Elon encouraged her to report everything as honestly as possible, and actually fulfilled all her requests. Fear returned in 2024, because Elon got involved in politics and locals thought this could give him the power to go beyond Texan state laws to let SpaceX acquire broader areas, such as the highway or Boca Chica Beach, but this eventually did not happen. SpaceX's rapid expansion, however, continues, with its employees building houses anywhere in the area, including the two neighbors of Starship Station. She said the east side of Tarpon Bend Drive will soon be inhabited, blocking her view of the launch pad. I had followed the rocket developments at Boca Chica from the very beginning, but had never heard much about the impact on the lives of the (small) local community.</p>
+    
+    <p>When the Spacepoint couple left Starship Station, a mat they had forgotten on the roof of their minivan flew off. So I picked it up, chased the car, and gave it back to them. Maria was apparently astonished to see me running, and she encouraged me to talk with Ray, who also used to be a runner in his youth. He used to run from Boca Chica Village and onto the beach every day. He told me &laquo;Oh man, you inspired me to run again!&raquo;</p>
+            
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t-1d/foggy-view.jpeg" loading="lazy" decoding="async">
+          <figcaption>Foggy view of the production site (left) and the launch complex (right) from Tarpon Bend Drive, at T&minus;2h on December 20.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t-1d/sharhopper-cameras.jpeg" loading="lazy" decoding="async">
+        <figcaption>Photographers retrieving their remote cameras near the leg of Starhopper after the scrub.</figcaption>
+      </figure>
+      <figure>
+        <img src="flight-16-images/t-1d/vapor.jpeg" loading="lazy" decoding="async">
+        <figcaption>Vapor from the propellant tank farm blocks visibility enough to prevent LOX trucks from entering.</figcaption>
+      </figure>
+    </div>
+    
+    <p>As soon as Boca Chica Beach reopened, just 80 minutes after the scrub, I drove to the pad. Starship was different than the day before. It was <i>alive</i>. Every few minutes, Super Heavy was venting gaseous oxygen from a valve just below the common dome. Even from hundreds of meters away, I could see the valve moving, and the vent was loud enough (106 dB according to my watch) to force my hands on my ears. At the end of each vent episode, the semi-transparent flow of gas coming out of it was disappearing over 0.5 s before the sound stopped, reminding me that sound isn't fast enough to cover the sheer scale of Starship in negligible time.</p>
+    
+    <p>Honestly, Starship was almost scary. The LOX tank of Super Heavy and both tanks of the Ship were still covered by ice for over 10 m. The chopsticks were in launch position: wide open, leaving nothing in the way between Starship and the sky. The rocket really looked like it was ready to go anytime. Launch scrubs may be disappointing, but they offer a unique opportunity to see the rocket this much awake.</p>
+    
+    <p>On the road to the beach, a long column of LOX trucks had formed because the vapor from the tank farm (busy moving propellant back from the rocket) had invaded the road and made it impossible to see the surroundings. I ventured a little bit into the white cloud, which indeed felt cold, especially close to the ground; it seemed dangerous to progress further, so I backed off. The sight of everything going on on the other side of the road was unreal. It looked like alien technology. Another spectator, Jeff, shared the same feeling. He had witnessed the Apollo missions as a kid and had remained a rocket nerd ever since. Looking at Starship and the enormous tank farm, he told me &laquo;It's incredible. And it's a single man's vision.&raquo; I thought about it for a minute, and I had to agree. What SpaceX is achieving is much more of one man's vision than most people realize or want to admit.</p>
+    
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t-1d/security.jpeg" loading="lazy" decoding="async">
+          <figcaption>View of Starship from the entrance of the launch complex, about 90 minutes after the scrub. The LOX tank of Super Heavy is still visibly frosty.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t-1d/frosty-ship.jpeg" loading="lazy" decoding="async">
+        <figcaption>Another view of Starship after the scrub. The LOX and CH4 tanks of Ship 43 are still frosty. The chopsticks are in launch position.</figcaption>
+      </figure>
+      <figure>
+        <img src="flight-16-images/t-1d/manhole.jpeg" loading="lazy" decoding="async">
+        <figcaption>A manhole of the city of Starbase.</figcaption>
+      </figure>
+    </div>
+    
+    <p>I concluded that day's visit to Starbase with <a href="https://www.strava.com/activities/21415616634">another run</a>, this time 10 km back and forth from the pad to the production site. As I left the site, I thought about all the space enthusiasts coming all the way to the end of Highway 4 to admire the rocket, both individuals like me and people from news organizations like NSF and LabPadre. SpaceX owns pretty much all properties that the state of Texas let it buy. There are many "Private property. No trespassing." signs all around the launch complex and the production site. But the relationship between SpaceX and the space enthusiasts seemed great, with SpaceX workers being very kind to people on the road and all the fans being respectful of the properties of the company. Maybe Maria and the other locals were right to want the road and the beach to remain public (in just two days I heard many times &laquo;This is not his road.&raquo;), just not necessarily for the reason they thought.</p>
+    
+    <h2 id="T-0d">T&minus;0d (December 21): launch and booster catch</h2>
+    
+    <p>Launch day again, but this time the weather was spectacular. Already on the way from South Padre to Port Isabel I got a perfectly clear view of the tower and the vehicle. In classic SpaceX style, the teams had repaired the methane leak overnight and were targeting again 15:00 for liftoff. It was the winter solstice, and the eleventh anniversary of Orbcomm OG2-2. Everything seemed to be lined up perfectly. Once at Starship Station, good weather meant I had to cover myself in sunscreen and wear the Australian hat that accompanied me on the top of Mauna Loa, and through many other memorable adventures. I spent an hour on a phone call with my friend and former colleague Noemi, ate my lunch, and it was already time for the methane reclaim vent at T&minus;2h. I saw several weather balloons being flown from somewhere in the direction of Massey's... I guess to say that weather is not a concern one has to back that up with data.</p>
+    
+    <p>Like the day before, I switched from the NSF to the SpaceX stream at T&minus;40m. Anticipating a strong reaction during launch that could have attracted questions from people around me, I found for myself a spot on Tarpon Bend Drive that was in between Starship Station and the Rocket Ranch Outpost, far enough away from the crowds of either. With propellant load underway, I could see with the naked eye the frost level on Starship slowly rising, effectively acting as a visual countdown. The speed of prop load on Starship is mind-blowing, with 5250 metric tons of LOX and CH4 poured into the tanks across just over half an hour. At T&minus;7m, my hands and belly started tingling from the tension. At T&minus;1m SpaceX paused the countdown for three minutes that felt like an eternity. They can only do this for up to five minutes, before the cryogenic propellant warms up enough that the launch attempt must be scrubbed. Dan Huot on the stream was doing his best to reassure us that they would release the countdown in time, but I really feared they would not. As soon as I saw T&minus;59s, I exhaled a long sigh, removed the earbuds, put away my phone, and looked ahead.</p>
+    
+    <p>T&minus;7s. The deluge system spouted enormous amounts of water from the deck of the launch mount. T&minus;3s. Gaseous oxygen and methane from the Composite Overwrapped Pressure Vessels (COPVs) in the chines of B23 synchronously spin-started the LOX and CH4 turbines of the thirty-three Raptor 3 engines. Propellant flowed through the respective turbopumps, methane going all around the engine nozzle before entering its preburner. The fuel preburner igniter fired. T&minus;2s. The oxidizer preburner igniter fired. Fuel-rich preburner exhaust was now driving its turbine, spinning the pump on the same shaft and sucking CH4 from the tanks. Oxidizer-rich exhaust was doing exactly the same job on the other shaft, with the perfect harmony that full-flow staged combustion requires. The main chamber igniters fired. I saw a red flash in the flame trench. T&minus;1s. Combustion was now self-sustaining, sucking its own propellants from the tanks of B23. The engines throttled up. Every second, 593 kg of LOX and 165 kg of CH4 flowed through the pipes of each Raptor engine, for a total of 25 tons coming out of the bottom of B23. Every single second. The launch mount was no longer feeling the weight of the rocket.</p>
+
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t-0d/rocket-ranch-outpost.jpeg" loading="lazy" decoding="async">
+          <figcaption>The Rocket Ranch Outpost swollen with space enthusiasts before the launch.</figcaption>
+        </figure>
+        <figure>
+          <img src="flight-16-images/t-0d/view-liftoff-day.jpeg" loading="lazy" decoding="async">
+          <figcaption>My view on the production site (left) and the launch complex (right) from Tarpon Bend Drive, at T&minus;1h20m on launch day.</figcaption>
+        </figure>
+        <figure>
+          <img src="flight-16-images/t-0d/tyler-liftoff.jpg" loading="lazy" decoding="async">
+          <figcaption>Starship lifting off Pad 2 for Flight 16.<br>&#169; Tyler Rusin (@TheAstro_Cowboy)<br>for Launch Heaven (@LaunchHeavenX).</figcaption>
+        </figure>
+    </div>
+    
+    <p>T&plus;0s. The hold-down clamps opened and Starship lifted off. I fell to my knees, which would have prevented me from seeing the rocket had it not been going up. The methalox exhaust was so colorful: blue on the outside, red on the inside. The Mach diamonds seemed so long, and the plume never-ending. Starship cleared the tower and pitched downrange with a slow roll that made the Ship's aft flaps reflect the Sun for a split second. Then the sound arrived: initially a deep rumble, then a series of loud, extremely loud, bangs. Nothing prepares you for the intensity of that sound. I chose not to wear hearing protection, but maybe I should have, because you <i>feel</i> the sound anyway, as a rhythmic percussion on your chest. I fell down even further, now sitting on the ground, with both my hands on my mouth. Luckily, the rocket really does go up a lot, so that being on the ground actually helped me look at it. As Starship performed its gravity turn, the booster's engine bells became too bright for the eye.</p>
+    
+    <p>After just over two minutes, the Raptor 3 engines had almost completely emptied the booster's tanks of the 3650 tons of propellant loaded on the ground. Twenty-eight engines cut off (MECO), the Ship's six engines ignited in a staggered way, and the stages separated. The rocket was 60 km above the ground, but MECO and stage sep were easily visible. The almost empty booster flipped, reignited all its engines, and boosted back at 15 g. I could almost feel that acceleration in my stomach. For a while I kept both stages in my field of view: the Ship as a bright yellow dot (as I was facing its engine bells), the booster as a faint dot emitting a conical cloud. A man next to me asked &laquo;Hey man, how was that?&raquo; to which I replied &laquo;I'll comment... later.&raquo; with my voice broken by tears and without moving my eyes away from the show.</p>
+    
+    <p>At some point, I lost sight of the Ship. Meanwhile, after boostback shutdown the booster went pretty much directly overhead. For a minute it looked like it was not moving at all. But in the span of a few seconds, it just plummeted out of the sky like a meteor. Its size became apparent again. The angle of attack seemed almost too large for such a slender object. And the timing seemed almost too late to not crash into the ground, when it finally reignited its central thirteen engines. That resulted in a flash even brighter than liftoff. As soon as the exhaust stabilized, I saw it was green. &laquo;Oh no...&raquo; I thought, &laquo;It's engine-rich.&raquo; That's slang for the engines eating themselves: when their copper lining gets involved in the combustion, it makes the flame green. But it only lasted for a second or two. I then <i>saw the sound</i>, in the form of a shockwave propagating through the dust cloud that the liftoff had created above the launch pad.</p>
+    
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t-0d/groundtruth-pitching.jpeg" loading="lazy" decoding="async">
+          <figcaption>The vehicle is pitching downrange after clearing the tower.<br>&#169; Groundtruth (@GroundTruthPics).</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t-0d/david-diebold-ascent.jpeg" loading="lazy" decoding="async">
+        <figcaption>Starship during ascent.<br>&#169; David Diebold (@DavidJDPhotos).</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t-0d/free-fall.jpeg" loading="lazy" decoding="async">
+        <figcaption>Booster 23 free-falling out of the sky.<br>&#169; Gavin Richmond (@Tweetsiphotos)<br>for Launch Heaven (@LaunchHeavenX).</figcaption>
+        </figure>
+    </div>
+    
+    <p>For a split second I was not sure whether it was coming back for catch or diverting offshore, but then I saw it start the characteristic thrust vector acrobatics to translate into the tower arms as it descended. As it appeared about to touch down on the landing rails, the sonic boom arrived. It physically shook the vegetation and my clothes. It is the loudest bang I have ever heard (and felt), and I wouldn't want to hear it again without hearing protection. Two smaller but still incredibly loud bangs followed within less than a second, and then the rumble of the Raptors arrived. Booster 23 was hanging from the chopsticks. I briefly threw my fists to the sky and then I broke down.</p>
+    
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t-0d/green.jpeg" loading="lazy" decoding="async">
+          <figcaption>Engine-rich exhaust from one of the central three engines at the beginning of the landing burn.<br>&#169; Ceaser G (@CeaserG33)<br>for NASASpaceflight (@NASASpaceflight).</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t-0d/booster-catch.jpeg" loading="lazy" decoding="async">
+        <figcaption>Booster 23 about to be caught by Mechazilla.<br>&#169; Brian Papke (@photogbrian).</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t-0d/after-catch.jpeg" loading="lazy" decoding="async">
+        <figcaption>Less than 10 minutes after liftoff, B23 is hanging from the chopsticks, beneath the dust cloud it created at liftoff (left) and the condensation cloud produced during ascent (right).</figcaption>
+        </figure>
+    </div>
+    
+    <p>Still sitting on the ground, with my face hidden in my arms, I cried for maybe 5 or 10 minutes. I was releasing all the tension accumulated before and during the launch. Obviously I care about rockets, but this would be an intense experience for anybody. When I regained some composure and raised my head, the girl standing nearby asked &laquo;Do you want a picture with the booster?&raquo; I said &laquo;No thanks, I'm good. But how's the Ship?&raquo; She wasn't looking at the stream. So I tuned back in, saw that the Ship was healthy, and watched it fire one Raptor for its orbital insertion burn.</p>
+    
+    <p>I walked back to Starship Station, still looking at Mechazilla and B23 in the distance. Everyone there was also thrilled. I watched Ship 43 deploy its 24 Starlink V3 satellites on SpaceX's stream on Maria's TV, and then we tried to see the Ship in space with our naked eyes, when it passed again above Mexico 100 minutes after launch. Maria claimed to see it venting, low on the southeastern horizon, but I could not spot it. Then Maria prepared a hot-dog dinner for all her guests as we watched a beautiful sunset over Massey's.</p>
+    
+    <div class="figure-block panorama-row">
+        <figure>
+          <img src="flight-16-images/t-0d/sunset-masseys.jpeg" alt="The sun setting across the water behind Massey's" loading="lazy" decoding="async">
+          <figcaption>Sunset over Massey's, the Rio Grande, and a stretch of Mexico, seen from Starship Station.</figcaption>
+        </figure>
+        <figure>
+          <!-- Show the crop here and keep the full photo in src for gallery.js. -->
+          <img src="flight-16-images/t-0d/panorama.jpeg" srcset="flight-16-images/t-0d/panorama-wide.jpeg 1x"
+               alt="Spectators beside the illuminated launch tower and booster at sunset" loading="lazy" decoding="async">
+          <figcaption>Booster 23 sits on Pad 2 after Flight 16. SpaceX workers inspect the rocket and the tower ahead of the Ship catch the following day, a small crowd of enthusiasts gathers at the entrance of the launch complex, and the sun sets behind the Gigabay in the distance.</figcaption>
+        </figure>
+    </div>
+    
+    <p>As soon as I got the text that the beach had reopened, I rushed to the pad. The booster had been lowered back onto the deck, attached to its QDs and detanked. I had just seen it fly to the edge of space, and here it was again, intact, sitting on the pad as if it was ready to have another Ship stacked and go again. Exhilarating and unreal. The same oxygen vent as the day before was active intermittently. I joined a small crowd that had gathered by the entrance of the launch complex. SpaceX workers were coming and going. We recognized Jacob McKenzie, VP of Raptor at SpaceX. We applauded and cheered all of the employees, and they responded grinning and waving from their Cybertrucks. I spent many hours there, talking with the other fans, only interrupted by the loud oxygen vents. There were all sorts of people, and most of them had seen many launches elsewhere. I met Jessica Mathis who wrote a book on Starship and had insider information on the work culture in different aerospace companies; Art King who traveled many times from Washington State to Starbase; and others that had seen every single Starship launch because they lived in South Texas. We stayed late into the evening, partly because it was a magical moment nobody wanted to end, and partly because we hoped SpaceX would move B23 on the Booster Transport Stand and roll it back. But the announced road delay was from 3:00 to 8:00, so eventually we gave up. I drove the usual one hour, back to South Padre, this time with my phone on SpaceX's stream of Ship 43 orbiting the Earth. Test Shot Starfish was the soundtrack of the official stream too.</p>
+                                    
+    <h2 id="T+1d">T&plus;1d (December 22): the Holy Grail of Rocketry</h2>
+    
+    <p>I woke up early because the road closure for the Ship catch was scheduled for 9:15. The weather was initially pretty terrible, but it gradually improved throughout the morning until it was again almost as picture-perfect as the day before. The only difference was a very strong wind that persisted during the day. Soon after I reached Starship Station, Ray Pointer came back from a morning run holding a heat shield ceramic tile in his hands. That was certainly not something anyone was expecting! He told me &laquo;You inspired me to go back to my old running trail of 30 years, and look what I found in the sea!&raquo; Everyone at Starship Station came together and started looking at the tile. Unsurprisingly, it was very light. It had two attachment pins made of metal and fabric still in place, while the third one was missing (was it perhaps still on the Ship?), in correspondence to some minor damage in the material of the tile. The tile was otherwise intact. This attachment system looked different from that found in pictures of other tiles online. It also had no detectable curvature. For these reasons, I speculated it was one of the 24 experimental tiles on the leeward side of the aft flaps, as 7 of them were seen to be missing on SpaceX's stream. I suggested contacting SpaceX immediately, but Maria said &laquo;First I'll tell my friends, then I'll contact them.&raquo; She then made <a href="https://x.com/bocachicamaria1/status/2135429312916647964">this post</a> on X asking Elon to come see it.</p>
+        
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t+1d/ray-maria-tile.jpeg" loading="lazy" decoding="async">
+          <figcaption>Maria and Ray Pointer with the heat shield tile he found, still covered with sand from Boca Chica Beach.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t+1d/me-tile.jpeg" loading="lazy" decoding="async">
+        <figcaption>Me holding the tile.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t+1d/back-tile.jpeg" loading="lazy" decoding="async">
+        <figcaption>The back side of the tile. Two attachment pins containing metal and fabric were still in place, while the third one was missing.</figcaption>
+        </figure>
+    </div>
+    
+    <p>Tim Dodd, the Everyday Astronaut, got the news and came to Starship Station to take pictures of the tile. Maria didn't see that, but after it happened, she took the tile inside her campervan. I think she had some personal grievances with popular aerospace YouTubers, dating back to when she was still living in Boca Chica. I insisted that we contact SpaceX directly through their debris hotline, for them to come take the tile, but she said &laquo;SpaceX has all the info it needs. They probably don't even want it back.&raquo; I thought that tagging Elon on X was not an appropriate way to let SpaceX know. I thought about what to do, and I wrote an email to recovery@spacex.com, linking Maria's post on X and asking them to keep my email confidential if they decided to come. I scheduled it for 13:40, just 5 minutes before the expected Ship catch. <i>(Maria, if you are reading this, please understand my reasons. While keeping the tile would have been a nice personal treasure for you, in the grand scheme of things it is much better if it goes back to the SpaceX engineers, especially because it is likely a tile testing a new type of attachment pin.)</i></p>
+    
+    <p>On SpaceX's stream I saw Ship 43 fire one of its Raptors for the deorbit burn, pass the contingency checkpoints, and begin to re-enter the atmosphere. The sight of red plasma around Starship never gets old. As during Flight 15, Starship was about to come back to the place where it began its journey, after 14 orbits around planet Earth. But this time the significance was symbolically greater: because Super Heavy had been caught the day before, this could represent the first time in history an entire rocket would be recovered. 100% recovery, allowing 100% reuse. That's the ultimate goal of SpaceX's program of propulsive landings, which was the very thing that had gotten me into rocketry over a decade before. The Holy Grail, as the company describes it.</p>
+    
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t+1d/station.jpeg" loading="lazy" decoding="async">
+          <figcaption>Starship Station. My car is the smallest one; none of the other large vehicles hosted more than two people. &laquo;We are in America.&raquo;</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t+1d/maxevans-ship-falling.jpeg" loading="lazy" decoding="async">
+        <figcaption>Ship 43's belly flop.<br>&#169; Max Evans (@_MaxQ_)<br>for NASASpaceflight (@NASASpaceflight).</figcaption>
+        </figure>
+        <figure>
+          <img src="flight-16-images/t+1d/colleen-flip.jpeg" loading="lazy" decoding="async">
+          <figcaption>Ship 43 performing the final flip maneuver.<br>&#169; Colleen (@colleenadastra).</figcaption>
+        </figure>
+    </div>
+        
+    <p>I positioned myself in the same spot as the day before. I followed the stream until the Gulf appeared in a corner of the onboard cameras, then I put away my phone and earbuds. I knew the Ship would be coming from the northeast, following the swoosh maneuver above South Padre Island. Nobody knew exactly where to look, however. Then I heard somebody at the Rocket Ranch Outpost shouting. I let my eyes quickly scan the sky, and I found it. And I fell on my knees again. Because it was still so high up in the atmosphere, the black heat shield appeared gray-blueish. It was directly overhead, big enough that its shape was clearly discernible, and apparently not moving at all. In fact, it almost looked like it had already overshot its target landing site. Over the course of a couple of minutes, it appeared to very slowly fall from the zenith toward the horizon. The few people directly around me still hadn't spotted it, so I kept my finger pointed at it the whole time, to help them find it.</p>
+    
+    <p>For about 20 seconds it passed behind the only cloud in the sky. The sonic boom arrived: two (rather than three) bangs, less loud than the booster's, with more temporal separation between them (perhaps a full second), and a lower amount of high frequencies in the spectrum. When the Ship emerged from behind the cloud, it was in the middle of its final yaw maneuver to align itself with Pad 2. Such a gentle and controlled fall, until it finally launched tongues of fire from its skirt. Still on my knees, I threw my fists up and shouted &laquo;Yeees!&raquo; as the Ship flipped and swung to the other side of the tower. I saw the first Raptor shutdown just before the vehicle entered the hug of Mechazilla and came to rest. There it was, hanging from the same chopsticks where it launched from a day earlier.</p>
+    
+    <p>I fully sat down on the ground, thinking about what I had just witnessed. The booster was back. The Ship was back. The Starlinks were in orbit. No compromises. The sci-fi world of spaceships coming and going from planet Earth was right ahead of me.</p>
+    
+    <div class="figure-block">
+        <figure>
+        <img src="flight-16-images/t+1d/groundtruth-inclined.jpeg" loading="lazy" decoding="async">
+        <figcaption>Ship 43 swinging before catch.<br>&#169; Groundtruth (@GroundTruthPics).</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t+1d/after-catch.jpeg" loading="lazy" decoding="async">
+        <figcaption>Starship is caught, completing the first full recovery of an orbital rocket.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t+1d/police-tile.jpeg" loading="lazy" decoding="async">
+        <figcaption>A Starbase policewoman came to Starship Station to pick up the heat shield tile.</figcaption>
+        </figure>
+    </div>
+    
+    <p>I walked back to Starship Station grinning. At 13:55, just 10 minutes after the catch, a Starbase policewoman arrived with a Cybertruck to pick up the tile. I could see a hint of disappointment in Maria's eyes as she told the policewoman &laquo;We wanted Elon to come pick it up. I know Elon very well. Do you know Elon?&raquo; I told myself I did the right thing sending the email. The policewoman was very kind to everybody, and posed for several pictures before finally taking the tile with her. She told Maria &laquo;I already have your name, right?&raquo; Maria replied &laquo;No? I didn't give it to you?&raquo; and the policewoman &laquo;Oh that's right, I forgot, then let me get your and your husband's details.&raquo; That made me think she probably came because of the email. One minute later, she came back from her Cybertruck gifting all of us with SpaceX swag! I got a Starship t-shirt with schematics of the rocket and its engines on the back. Maria was smiling again too. A happy ending!</p>
+    
+    <p>People started leaving Starship Station. Some of them asked me whether I was trying to get hired by SpaceX. I replied that no, my place is in academia, but if one day AI destroys it then I'll see. I waited several hours for the beach to reopen. Just when I thought they'd keep it closed until the evening, and I changed clothes and was ready to go for a run on Tarpon Bend Drive, I got the text. So I drove to the launch pad.</p>
+        
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t+1d/McCarthy-ship-catch.jpeg" loading="lazy" decoding="async">
+          <figcaption>Ship 43 about to be caught by Mechazilla.<br>&#169; Andrew McCarthy (@AJamesMcCarthy).</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t+1d/ship-hanging.jpeg" loading="lazy" decoding="async">
+        <figcaption>Ship 43 hours after the catch.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t+1d/ship-moon.jpeg" loading="lazy" decoding="async">
+        <figcaption>Ship 43 hangs from the chopsticks under a full moon.</figcaption>
+        </figure>
+    </div>
+    
+    <p>The view was even more alien than the day before, because Starship was hanging 100 m above the ground, in the sunset of Boca Chica. The silhouette of its three Raptor Vacuum engines was visible under the skirt. Unreal. Welcome back from space, Ship 43. People of all ages came to greet the Ship. Old men saying &laquo;I watched the Apollo missions as a kid, and I lived long enough to see this!&raquo;, kids screaming &laquo;We are going to Mars!?&raquo; and adults crying because they knew the answer was yes. The history of the humanity unfolding on a public road in South Texas, where 10 years ago there was nothing but a fishermen's village.</p>
+    
+    <p>I did eventually do my <a href="https://www.strava.com/activities/21438350268">run</a> as the sun set. SpaceX workers often looked at me surprised to see someone casually jogging in that place. But as I smiled at them, and they grinned back, there was this glance of reciprocal understanding, as if they thought: "Yeah, I guess there's no more epic place to go for a jog today."</p>
+    
+    <p>In the evening I drove back to South Padre, ate a trashy pizza, and went for a long walk on the beach, under the full moon and fighting the strong wind. I put my earpods on and listened to <a href="https://open.spotify.com/track/2j4vTF3XLWkZT1wqoIyeJN?si=e6735c68c30c4320">Touch Space</a>:</p>
+            
+    <p><i>&laquo;Does the blood move in your hand?<br>
+        Does your hand move to touch metal?<br>
+        Does that metal move to touch space?<br>
+        Do wild thoughts of travel and migration move behind your flesh?<br>
+        They do!<br>
+        A billion years ago,<br>
+        When we came out of the sea of this Earth,<br>
+        And we formed a spine for ourselves,<br>
+        And we reared ourselves up upon this land,<br>
+        And we lived in caves and were terrified,<br>
+        And we lived in trees and were afraid,<br>
+        And we finally formed cities against the night.<br>
+        We are daring to do the great thing.<br>
+        We are going to space.<br>
+        We're gonna live forever.<br>
+        We are part of a long effort of the Universe to understand itself.<br>
+        And that's what space travel is all about.&raquo;</i></p>
+    
+    <p>And then <a href="https://open.spotify.com/track/6KlSL3zgi9Tl2oNgGeC7H0?si=87a99189f9bf4a9e">Sputnik</a>:</p>
+    
+    <p><i>&laquo;Man stands on the threshold of outer space.<br>
+        It's the biggest story of the year!<br>
+        This launching of the Russian satellite, which brings in the realm of possibility<br>
+        all those wild science-fiction stories of interplanetary travel. It's fascinating.<br>
+        They tell us the world may never be the same again.<br>
+        A pilotless spaceship. Man's advanced scout. In outer space.&raquo;</i></p>
+    
+    <h2 id="T+2d">T&plus;2d (December 23): empty pads</h2>
+    
+    <p>Based on the Flight 15 timeline, my hope was that they would roll Ship 43 back to the production site during daytime. But maybe SpaceX was already getting faster at post-catch operations, and they rolled it back already around 23:30 on December 22, when it was too late for me to drive back to Starbase. So I had a free day in South Padre. I worked a bit in the morning and went for a windy <a href="https://www.strava.com/activities/21446430888">run</a> around Isla Blanca before lunch. Both launch pads were now empty. But sooner or later, Booster 23 and Ship 43 will be stacked together again, ready for another journey to space.</p>
+    
+    <div class="figure-block">
+        <figure>
+          <img src="flight-16-images/t+2d/shirt.jpeg" loading="lazy" decoding="async">
+          <figcaption>The back of the Starship shirt I got from the Starbase policewoman.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t+2d/mock-up.jpeg" loading="lazy" decoding="async">
+        <figcaption>A mock-up of Starship near a kids' store.</figcaption>
+        </figure>
+        <figure>
+        <img src="flight-16-images/t+2d/flap.jpeg" loading="lazy" decoding="async">
+        <figcaption>The forward flap of one of the SN prototypes, at the entrance of the Brownsville airport.</figcaption>
+        </figure>
+    </div>
+    
+    <p>I wore the Starship t-shirt I got the day before and went for lunch at a restaurant. When it was time to pay, the waiter told me &laquo;Did you see the show yesterday? Incredible, eh?&raquo; I took a walk around South Padre soon thereafter. In kids' stores, suits of Apollo astronauts and toys of the Space Shuttle were now joined by model Starships. On the streets, big mock-ups of the Ship attracted customers on vacation. Back in 1951, years before Sputnik, Arthur C. Clarke got it right: for all but a vanishingly brief instant near the dawn of history, the word "ship" will mean "spaceship."</p>
+        
+</div>
+
+<script src="gallery.js" defer></script>
+
+</body>

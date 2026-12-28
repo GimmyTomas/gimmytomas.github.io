@@ -273,6 +273,21 @@ figure.float-right-big {
     margin: 0;       /* keep spacing cleaner */
 }
 
+@media (min-width: 769px) {
+    .panorama-row {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .panorama-row figure {
+        max-width: none;
+    }
+
+    .panorama-row figure:last-child {
+        grid-column: span 2;
+    }
+}
+
 .figure-block-vertical {
     display: flex;
     flex-wrap: wrap;
